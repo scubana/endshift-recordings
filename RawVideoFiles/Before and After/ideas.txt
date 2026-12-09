@@ -1,0 +1,20 @@
+0, 14, 46. is an easy before/after of the office (can even rinse/repeat for new new office)
+1, 11, 40. before and after of main menu screen
+2, 13, 42, 57. before/after of waking up in office
+4, 15, 47. elevator before/after
+9. before/after of getting in and out of car
+12. before make an arrow pointing at "toll booth"
+	after is new toll booth
+16, 32, 37, 38, 49. before/after of parking garage
+10, 17, 53. before/after of beating the game (minigame show off)
+20. before/after of fog
+21, 39. before/after splash screen
+22 and 41. before/after settings
+25. before/after paused menu
+26. before/after heartbeat (can have newest iterations too)
+28, 44, 50. before/after key item interaction
+30, 33, 51. before/after battery game (this one has a big jump w the animated hand)
+31, 52. before/after gas minigame
+35 and 54, 55. before/after showing how chases go (might wanna replace killer model)
+43. before/after player desk (we dont have after yet)
+45 and 58. before/after janitor (would be funny to have him smokig..)
